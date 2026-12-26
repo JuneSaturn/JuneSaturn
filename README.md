@@ -3,7 +3,7 @@ Currently trying to turn questionable ideas into playable games. Since 2014.
 
 ## Ongoing Projects
 * 🎮 **The Sword Cinema**: Top-down action RPG. `Unity / C#`
-* 💾 **[MagPass](https://github.com/JuneSaturn/magpass)**: Open format and [library](https://github.com/JuneSaturn/magpass/magport) that packs save data from supported games into a single file. Fully offline: back it up, share it, or sync it any way you like. `Rust / Slint / C#`
+* 💾 **[MagPass](https://github.com/JuneSaturn/magpass)**: Open format and [library](https://github.com/JuneSaturn/magpass/tree/main/magport) that packs save data from supported games into a single file. Fully offline: back it up, share it, or sync it any way you like. `Rust / Slint / C#`
 
 ## Side Projects
 * 🕹️ **[Magic Arcade](https://github.com/JuneSaturn/arcade-magique)**: Lightweight minigame bundles. Each edition has its own tech stack and target platform. `C / C++`
